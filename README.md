@@ -15,6 +15,14 @@ este mismo doc README de presentación es esta WEBSITE
 https://ozclef.github.io/ozclef/
 
 
+##  DICIEMBRE 2026 
+
+#### equipo actual reciente
+
+
+<img width="1165" height="547" alt="image" src="https://github.com/user-attachments/assets/59822e6b-a10f-4ca8-b306-87cabf7fbe3b" />
+
+
 
 
 ##  website ozclef profile GITHUB 2025 - PRINCIPAL
